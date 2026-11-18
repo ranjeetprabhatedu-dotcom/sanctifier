@@ -21,6 +21,8 @@ import subprocess
 import sys
 import time
 
+import utils.transport
+import utils.session
 LATENCY_BUDGET_MS = 500
 EDIT_ROUNDS = 5
 
